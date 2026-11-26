@@ -3,11 +3,10 @@ import { NavLink, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { Menu, X } from 'lucide-react';
 import Container from '../ui/Container';
-import Button from '../ui/Button';
+import ApplyButton from '../ui/ApplyButton';
 import Logo from './Logo';
 import LanguageToggle from './LanguageToggle';
 import { navItems } from '../../data/navigation';
-import { site } from '../../config/site';
 import { useScrolled } from '../../hooks/useScrolled';
 
 const desktopLink = ({ isActive }) =>
@@ -60,9 +59,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-3">
           <LanguageToggle />
-          <Button href={site.applyUrl} size="sm" className="max-sm:hidden">
-            {t('nav.apply')}
-          </Button>
+          <ApplyButton label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="sm" className="max-sm:hidden" />
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
@@ -88,9 +85,7 @@ export default function Navbar() {
               {t(`nav.${id}`)}
             </NavLink>
           ))}
-          <Button href={site.applyUrl} size="lg" className="mt-4">
-            {t('nav.apply')}
-          </Button>
+          <ApplyButton label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="lg" className="mt-4" />
         </Container>
       </nav>
     </header>

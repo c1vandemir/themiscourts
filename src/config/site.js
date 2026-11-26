@@ -8,6 +8,9 @@ export const site = {
   eventDate: '2027-02-05T09:00:00+03:00',
   // false iken sayaç 00:00:00:00'da sabit durur. Tarih kesinleşince true yapın.
   countdownActive: true,
+  // Başvurular açılınca: applyUrl'e gerçek form linkini yazıp applyOpen'ı true yapın.
+  // false iken tüm başvuru butonları tıklanamayan "Yakında" etiketine dönüşür.
+  applyOpen: false,
   applyUrl: 'https://forms.gle/your-application-form',
   // Footer'daki "Kulüp Tüzüğü" bağlantısı
   charterUrl: 'https://docs.google.com/document/d/1nAA3f2t6FAhb3iMXEuS_TLHiAGFtLt3P/mobilebasic',

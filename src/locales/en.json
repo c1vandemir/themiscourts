@@ -43,6 +43,7 @@
     "contact": "Contact",
     "notFound": "Page Not Found",
     "apply": "Apply",
+    "applySoon": "Applications Soon",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "language": "Language"
@@ -50,6 +51,7 @@
   "hero": {
     "eyebrow": "5–6–7 February 2027",
     "apply": "Apply Now",
+    "applySoon": "Applications Opening Soon",
     "explore": "Explore the Courts",
     "started": "Hearings are in session — good luck to all!",
     "units": {
@@ -133,6 +135,7 @@
     "details": "Learn More",
     "less": "Show Less",
     "apply": "Apply",
+    "applySoon": "Coming Soon",
     "items": {
       "cas": {
         "abbr": "CAS",

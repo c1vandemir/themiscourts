@@ -43,6 +43,7 @@
     "contact": "İletişim",
     "notFound": "Sayfa Bulunamadı",
     "apply": "Başvur",
+    "applySoon": "Başvurular Yakında",
     "openMenu": "Menüyü aç",
     "closeMenu": "Menüyü kapat",
     "language": "Dil seçimi"
@@ -50,6 +51,7 @@
   "hero": {
     "eyebrow": "5–6–7 Şubat 2027",
     "apply": "Hemen Başvur",
+    "applySoon": "Başvurular Çok Yakında",
     "explore": "Mahkemeleri Keşfet",
     "started": "Duruşmalar başladı — hepinize başarılar!",
     "units": {
@@ -133,6 +135,7 @@
     "details": "Daha Fazla Bilgi",
     "less": "Daha Az Göster",
     "apply": "Başvur",
+    "applySoon": "Yakında",
     "items": {
       "cas": {
         "abbr": "CAS",

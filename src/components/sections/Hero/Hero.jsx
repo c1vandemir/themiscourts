@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import Container from '../../ui/Container';
 import Button from '../../ui/Button';
+import ApplyButton from '../../ui/ApplyButton';
 import Countdown from './Countdown';
 import { site } from '../../../config/site';
 import heroImage from '../../../assets/hero-cibali.jpg';
@@ -34,10 +35,7 @@ export default function Hero() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Button href={site.applyUrl} size="lg">
-            {t('hero.apply')}
-            <ArrowRight className="h-5 w-5" aria-hidden="true" />
-          </Button>
+          <ApplyButton label={t('hero.apply')} soonLabel={t('hero.applySoon')} arrow size="lg" />
           <Button to="/courts" variant="outlineLight" size="lg">
             {t('hero.explore')}
           </Button>

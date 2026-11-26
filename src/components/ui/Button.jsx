@@ -19,9 +19,13 @@ const sizes = {
   lg: 'px-8 py-4 text-base',
 };
 
+export function buttonClass({ variant = 'primary', size = 'md', className = '' } = {}) {
+  return `${base} ${variants[variant]} ${sizes[size]} ${className}`;
+}
+
 /** `to` verilirse router <Link>, `href` verilirse <a>, hiçbiri yoksa <button> render eder. */
 export default function Button({ variant = 'primary', size = 'md', className = '', to, href, children, ...props }) {
-  const classes = `${base} ${variants[variant]} ${sizes[size]} ${className}`;
+  const classes = buttonClass({ variant, size, className });
 
   if (to) {
     return (

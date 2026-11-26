@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Globe } from 'lucide-react';
-import Button from '../../ui/Button';
-import { site } from '../../../config/site';
+import { Globe } from 'lucide-react';
+import ApplyButton from '../../ui/ApplyButton';
 
 export default function CourtCard({ id, icon: Icon, language }) {
   const { t } = useTranslation();
@@ -49,10 +48,7 @@ export default function CourtCard({ id, icon: Icon, language }) {
           >
             {expanded ? t('courts.less') : t('courts.details')}
           </button>
-          <Button href={`${site.applyUrl}?court=${id}`} variant="navy" size="sm">
-            {t('courts.apply')}
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Button>
+          <ApplyButton label={t('courts.apply')} soonLabel={t('courts.applySoon')} court={id} arrow variant="navy" size="sm" />
         </div>
       </div>
     </article>
