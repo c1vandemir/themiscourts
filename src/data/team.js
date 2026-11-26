@@ -55,7 +55,7 @@ export const team = {
         { name: 'Arda Isıyel', role: 'usg', court: 'CAS', photo: ardaIsiyel },
         { name: 'Zeynep Yılmaz', role: 'usg', court: 'WIPO', photo: zeynepYilmaz },
         { name: 'Yusuf Altun', role: 'usg', court: 'ISTAC' },
-        { name: 'Safvet Yusuf Tığlı', role: 'usg', court: 'ECHR' },
+        { name: 'Simay Arıcan', role: 'usg', court: 'ECHR' },
       ],
     },
   ],

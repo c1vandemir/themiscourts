@@ -9,6 +9,8 @@ export const site = {
   // false iken sayaç 00:00:00:00'da sabit durur. Tarih kesinleşince true yapın.
   countdownActive: true,
   applyUrl: 'https://forms.gle/your-application-form',
+  // Footer'daki "Kulüp Tüzüğü" bağlantısı
+  charterUrl: 'https://docs.google.com/document/d/1nAA3f2t6FAhb3iMXEuS_TLHiAGFtLt3P/mobilebasic',
   // Formspree, Getform vb. bir uç nokta. Boş bırakılırsa form, seçilen departmanın adresine e-posta taslağı açar.
   contactEndpoint: '',
   // Google Maps araması (API anahtarı gerekmez)
