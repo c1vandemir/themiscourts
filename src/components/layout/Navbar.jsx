@@ -59,7 +59,7 @@ export default function Navbar() {
 
         <div className="flex items-center gap-3">
           <LanguageToggle />
-          <ApplyButton label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="sm" className="max-sm:hidden" />
+          <ApplyButton to="/courts" label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="sm" className="max-sm:hidden" />
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
@@ -85,7 +85,7 @@ export default function Navbar() {
               {t(`nav.${id}`)}
             </NavLink>
           ))}
-          <ApplyButton label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="lg" className="mt-4" />
+          <ApplyButton to="/courts" label={t('nav.apply')} soonLabel={t('nav.applySoon')} size="lg" className="mt-4" />
         </Container>
       </nav>
     </header>

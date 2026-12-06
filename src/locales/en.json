@@ -136,6 +136,10 @@
     "less": "Show Less",
     "apply": "Apply",
     "applySoon": "Coming Soon",
+    "roles": {
+      "advocate": "Apply as Advocate / Counsel",
+      "judge": "Apply as Judge / Arbitrator"
+    },
     "items": {
       "cas": {
         "abbr": "CAS",

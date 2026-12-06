@@ -19,6 +19,9 @@ import seyidMuhammedOzkas from '../assets/team/seyid-muhammed-ozkas.jpg';
 import atesBatuPancuk from '../assets/team/ates-batu-pancuk.jpg';
 import ardaIsiyel from '../assets/team/arda-isiyel.jpg';
 import zeynepYilmaz from '../assets/team/zeynep-yilmaz.jpg';
+import ozgeZorlu from '../assets/team/ozge-zorlu.jpg';
+import aycaBuldur from '../assets/team/ayca-buldur.jpg';
+import yusufAltun from '../assets/team/yusuf-altun.jpg';
 
 // Sekmelerin üstünde büyük portre kartlarıyla gösterilen çekirdek ekip.
 export const featured = [
@@ -50,11 +53,11 @@ export const team = {
       group: 'usgs',
       members: [
         { name: 'Halil Erdem Polat', role: 'usg', court: 'ACM', photo: halilErdemPolat },
-        { name: 'Ayça Buldur', role: 'usg', court: 'ACM' },
-        { name: 'Özge Zorlu', role: 'usg', court: 'AYM' },
+        { name: 'Ayça Buldur', role: 'usg', court: 'ACM', photo: aycaBuldur },
+        { name: 'Özge Zorlu', role: 'usg', court: 'AYM', photo: ozgeZorlu },
         { name: 'Arda Isıyel', role: 'usg', court: 'CAS', photo: ardaIsiyel },
         { name: 'Zeynep Yılmaz', role: 'usg', court: 'WIPO', photo: zeynepYilmaz },
-        { name: 'Yusuf Altun', role: 'usg', court: 'ISTAC' },
+        { name: 'Yusuf Altun', role: 'usg', court: 'ISTAC', photo: yusufAltun },
         { name: 'Simay Arıcan', role: 'usg', court: 'ECHR' },
       ],
     },

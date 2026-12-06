@@ -35,7 +35,7 @@ export default function Hero() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <ApplyButton label={t('hero.apply')} soonLabel={t('hero.applySoon')} arrow size="lg" />
+          <ApplyButton to="/courts" label={t('hero.apply')} soonLabel={t('hero.applySoon')} arrow size="lg" />
           <Button to="/courts" variant="outlineLight" size="lg">
             {t('hero.explore')}
           </Button>

@@ -2,12 +2,15 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Globe } from 'lucide-react';
 import ApplyButton from '../../ui/ApplyButton';
+import { site } from '../../../config/site';
 
 export default function CourtCard({ id, icon: Icon, language }) {
   const { t } = useTranslation();
   const [expanded, setExpanded] = useState(false);
   const key = `courts.items.${id}`;
   const descId = `court-${id}-desc`;
+  const forms = site.applyForms[id];
+  const roleForms = Array.isArray(forms) ? forms : null;
 
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-3xl bg-card ring-1 ring-line transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-navy-900/10 hover:ring-ink">
@@ -38,17 +41,39 @@ export default function CourtCard({ id, icon: Icon, language }) {
           </p>
         </div>
 
-        <div className="mt-auto flex items-center justify-between gap-3 pt-7">
-          <button
-            type="button"
-            aria-expanded={expanded}
-            aria-controls={descId}
-            onClick={() => setExpanded((v) => !v)}
-            className="text-sm font-semibold text-ink underline-offset-4 hover:text-ink/70 hover:underline"
-          >
-            {expanded ? t('courts.less') : t('courts.details')}
-          </button>
-          <ApplyButton label={t('courts.apply')} soonLabel={t('courts.applySoon')} court={id} arrow variant="navy" size="sm" />
+        <div className="mt-auto pt-7">
+          <div className="flex items-center justify-between gap-3">
+            <button
+              type="button"
+              aria-expanded={expanded}
+              aria-controls={descId}
+              onClick={() => setExpanded((v) => !v)}
+              className="text-sm font-semibold text-ink underline-offset-4 hover:text-ink/70 hover:underline"
+            >
+              {expanded ? t('courts.less') : t('courts.details')}
+            </button>
+            {!roleForms && (
+              <ApplyButton href={forms} label={t('courts.apply')} soonLabel={t('courts.applySoon')} arrow variant="navy" size="sm" />
+            )}
+          </div>
+
+          {/* Birden fazla rolün ayrı formu varsa (WIPO, ECHR) her rol için tam genişlikte bir buton */}
+          {roleForms && (
+            <div className="mt-5 grid gap-2.5">
+              {roleForms.map(({ role, url }, i) => (
+                <ApplyButton
+                  key={role}
+                  href={url}
+                  label={t(`courts.roles.${role}`)}
+                  soonLabel={t(`courts.roles.${role}`)}
+                  arrow
+                  variant={i === 0 ? 'navy' : 'outlineDark'}
+                  size="sm"
+                  className="w-full"
+                />
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </article>

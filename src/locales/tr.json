@@ -136,6 +136,10 @@
     "less": "Daha Az Göster",
     "apply": "Başvur",
     "applySoon": "Yakında",
+    "roles": {
+      "advocate": "Avukat / Vekil Başvurusu",
+      "judge": "Yargıç / Hakem Başvurusu"
+    },
     "items": {
       "cas": {
         "abbr": "CAS",
