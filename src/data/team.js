@@ -22,6 +22,7 @@ import zeynepYilmaz from '../assets/team/zeynep-yilmaz.jpg';
 import ozgeZorlu from '../assets/team/ozge-zorlu.jpg';
 import aycaBuldur from '../assets/team/ayca-buldur.jpg';
 import yusufAltun from '../assets/team/yusuf-altun.jpg';
+import simayArican from '../assets/team/simay-arican.jpg';
 
 // Sekmelerin üstünde büyük portre kartlarıyla gösterilen çekirdek ekip.
 export const featured = [
@@ -58,7 +59,7 @@ export const team = {
         { name: 'Arda Isıyel', role: 'usg', court: 'CAS', photo: ardaIsiyel },
         { name: 'Zeynep Yılmaz', role: 'usg', court: 'WIPO', photo: zeynepYilmaz },
         { name: 'Yusuf Altun', role: 'usg', court: 'ISTAC', photo: yusufAltun },
-        { name: 'Simay Arıcan', role: 'usg', court: 'ECHR' },
+        { name: 'Simay Arıcan', role: 'usg', court: 'ECHR', photo: simayArican },
       ],
     },
   ],
