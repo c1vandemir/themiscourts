@@ -45,6 +45,17 @@ export default function Sponsors({ withHeading = true }) {
 
       {hasSponsors && (
         <div className={`space-y-14 ${withHeading ? 'mt-16' : ''}`}>
+          {/* Kademesiz sponsorlar: başlıksız, büyük grid */}
+          {sponsors.main.length > 0 && (
+            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {sponsors.main.map((s) => (
+                <li key={s.name}>
+                  <SponsorLogo tier="main" {...s} />
+                </li>
+              ))}
+            </ul>
+          )}
+
           {/* Altın: sabit, büyük grid */}
           {sponsors.gold.length > 0 && (
             <div>
